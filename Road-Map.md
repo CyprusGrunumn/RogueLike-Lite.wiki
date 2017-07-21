@@ -1,4 +1,4 @@
-This page is here to give a rough idea of my plans for this game in the future.
+## This page is here to give a rough idea of my plans for this game in the future.
 
 For now I'm following along with [Trystan's Guide](http://trystans.blogspot.com/2016/01/roguelike-tutorial-00-table-of-contents.html), but once I've finished his guide i plan on doing quite a few things:
 
